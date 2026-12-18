@@ -33,7 +33,8 @@ docs/github-actions-sync-blog.yml  GitHub Actions용 동기화 워크플로우(�
 ## 자동 동기화는 두 가지 경로로 돈다
 
 - **기본(지금 도는 것): Pickle 정기 작업** — 하루 두 번(10:15·15:15 KST) `scripts/build.py`를 돌려
-  새 글을 병합하고 이 저장소에 커밋·푸시합니다. GitHub 워크플로우 파일을 올릴 권한이 없어도 동작합니다.
+  새 글을 병합하고 이 저장소에 커밋·푸시합니다. GitHub 워크플로우 파일을 올릴 권한이 없어도 동작하며,
+  푸시할 브랜치는 저장소 기본 브랜치(`root`)를 따라갑니다.
 - **선택: GitHub Actions** — `docs/github-actions-sync-blog.yml` 내용을 웹 편집기에서
   `.github/workflows/sync-blog.yml`로 옮겨 넣으면 GitHub 쪽에서도 같은 동기화가 돕니다
   (`workflow_dispatch` + `cron: '15 1,6 * * *'`). 두 경로가 함께 돌아도 결과는 같고,
@@ -52,7 +53,7 @@ RSS 조회가 실패한 날은 저장된 글로 페이지만 다시 만들어 �
 **`lovesky974666-ai.github.io`** 여야 합니다. 다른 이름(예: `-`)이면 주소가 `https://lovesky974666-ai.github.io/<저장소이름>/`이 됩니다.
 GitHub에서 `Settings → Repository name`으로 이름을 바꾸면 그대로 루트 주소가 됩니다.
 
-홈페이지 공개는 `Settings → Pages`에서 **Source: Deploy from a branch → `main` / `/ (root)`** 로 켭니다.
+홈페이지 공개는 `Settings → Pages`에서 **Source: Deploy from a branch → `root` / `/`** 로 설정되어 있습니다(배포 브랜치는 저장소 기본 브랜치 `root`).
 
 ## 문구·정보를 고칠 때
 
