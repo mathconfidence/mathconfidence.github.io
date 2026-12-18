@@ -1,5 +1,5 @@
 # 에이드 수학 공부방 공개 홈페이지 — 검색엔진·AI 검색 크롤러 허용
-# https://lovesky974666-ai.github.io/
+# https://mathconfidence.github.io/
 
 User-agent: *
 Allow: /
@@ -51,4 +51,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://lovesky974666-ai.github.io/sitemap.xml
+Sitemap: https://mathconfidence.github.io/sitemap.xml

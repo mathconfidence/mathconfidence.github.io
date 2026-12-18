@@ -34,7 +34,7 @@ SITEMAP_PATH = os.path.join(ROOT, "sitemap.xml")
 RSS_URL = "https://rss.blog.naver.com/mathwithconfidence.xml"
 BLOG_URL = "https://blog.naver.com/mathwithconfidence"
 PLACE_URL = "https://map.naver.com/p/entry/place/1019078278"
-SITE_URL = "https://lovesky974666-ai.github.io/"
+SITE_URL = "https://mathconfidence.github.io/"
 RSS_TIMEOUT = 20
 LD_MAX_POSTS = 100  # JSON-LD ItemList에 넣을 최근 글 수(전체 글 수는 numberOfItems로 따로 적는다)
 

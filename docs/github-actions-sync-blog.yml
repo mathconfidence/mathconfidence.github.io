@@ -35,7 +35,7 @@ jobs:
       - name: 변경 사항 커밋·푸시
         run: |
           git config user.name "aid-math-home-bot"
-          git config user.email "lovesky974666-ai@users.noreply.github.com"
+          git config user.email "mathconfidence@users.noreply.github.com"
           if [ -z "$(git status --porcelain)" ]; then
             echo "변경된 내용이 없습니다."
             exit 0

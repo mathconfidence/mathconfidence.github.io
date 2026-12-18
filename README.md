@@ -1,7 +1,7 @@
 # 에이드 수학 공부방 공식 홈페이지
 
 용인 양지읍 **에이드 수학 공부방**의 공개 홈페이지입니다.
-<https://lovesky974666-ai.github.io/>
+<https://mathconfidence.github.io/>
 
 - 위치: 경기도 용인시 처인구 양지읍 남곡로 38-8 라온제나 204호 (용동중학교 옆)
 - 상담: 0507-1337-3256 (네이버 안심번호) · 정기휴무 화·목
@@ -49,8 +49,8 @@ RSS 조회가 실패한 날은 저장된 글로 페이지만 다시 만들어 �
 
 ## 저장소 이름과 공개 주소
 
-공개 주소가 `https://lovesky974666-ai.github.io/`(루트)가 되려면 이 저장소의 이름이
-**`lovesky974666-ai.github.io`** 여야 합니다. 다른 이름(예: `-`)이면 주소가 `https://lovesky974666-ai.github.io/<저장소이름>/`이 됩니다.
+공개 주소가 `https://mathconfidence.github.io/`(루트)가 되려면 이 저장소의 이름이
+**`mathconfidence.github.io`** 여야 합니다. 다른 이름(예: `-`)이면 주소가 `https://mathconfidence.github.io/<저장소이름>/`이 됩니다.
 GitHub에서 `Settings → Repository name`으로 이름을 바꾸면 그대로 루트 주소가 됩니다.
 
 홈페이지 공개는 `Settings → Pages`에서 **Source: Deploy from a branch → `root` / `/`** 로 설정되어 있습니다(배포 브랜치는 저장소 기본 브랜치 `root`).
@@ -61,7 +61,7 @@ GitHub에서 `Settings → Repository name`으로 이름을 바꾸면 그대로 
   정기휴무는 **화·목**입니다.
 - 학생 얼굴이 나온 사진은 쓰지 않습니다(초상권).
 - 문구는 `templates/index.template.html`에서 고치고 `python3 scripts/build.py`로 다시 만듭니다.
-- JSON-LD·`robots.txt`의 주소는 `https://lovesky974666-ai.github.io/` 기준입니다.
+- JSON-LD·`robots.txt`의 주소는 `https://mathconfidence.github.io/` 기준입니다.
 
 ## 직접 빌드하기
 
