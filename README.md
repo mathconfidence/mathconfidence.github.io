@@ -1,1 +1,52 @@
-# -
+# 에이드 수학 공부방 공식 홈페이지
+
+용인 양지읍 **에이드 수학 공부방**의 공개 홈페이지입니다.
+<https://lovesky974666-ai.github.io/>
+
+- 위치: 경기도 용인시 처인구 양지읍 남곡로 38-8 라온제나 204호 (용동중학교 옆)
+- 상담: 0507-1337-3256 (네이버 안심번호) · 정기휴무 화·목
+- 블로그: <https://blog.naver.com/mathwithconfidence>
+
+## 이 저장소가 하는 일
+
+1. **공부방 소개 페이지** — 학습 방식·후기·손풀이 사진·오시는 길·자주 묻는 질문.
+2. **블로그 글 아카이브** — 네이버 블로그에 올라온 글을 이 페이지에도 함께 쌓습니다.
+   매일 10:15·15:15(KST)에 GitHub Actions가 RSS를 확인해 새 글을 더합니다.
+3. **검색엔진·AI 검색 최적화** — JSON-LD(`LocalBusiness`·`EducationalOrganization`·`FAQPage`·`ItemList`),
+   `robots.txt`, `sitemap.xml`, Open Graph/Twitter 카드, `canonical` 링크.
+
+## 구조
+
+```
+index.html                      빌드 결과(직접 고치지 말 것 — build.py가 다시 만든다)
+sitemap.xml                     빌드 결과
+data/posts.json                 블로그 글 누적 저장소(빌드 결과이자 다음 빌드의 입력)
+scripts/build.py                RSS → posts.json 병합 → index.html·sitemap.xml 렌더링
+templates/index.template.html   페이지 본문 템플릿(문구·구조를 고칠 때는 이 파일)
+assets/style.css                디자인(코발트 블루 + 크림 모눈 노트, 다크 모드 대응)
+assets/app.js                   검색·주제 필터·더 보기·상세 패널 동작
+images/                         로고·손풀이 사진·공유용 카드 이미지
+robots.txt                      검색엔진·AI 크롤러 허용 + 사이트맵 위치
+.github/workflows/sync-blog.yml 매일 자동 동기화 워크플로우
+```
+
+## 글 누적 방식
+
+네이버 블로그 RSS는 **최근 50편만** 돌려줍니다. 그래서 `scripts/build.py`는
+RSS에서 받은 글을 `data/posts.json`에 **기존 글과 병합해 제한 없이 누적**합니다.
+`data/posts.json`이 곧 1~2년치 아카이브이므로 **지우지 마세요**.
+RSS 조회가 실패한 날은 저장된 글로 페이지만 다시 만들어 집니다(글이 사라지지 않음).
+
+## 문구·정보를 고칠 때
+
+- 확인되지 않은 정보는 넣지 않습니다: **영업시간 시각, 수강료, 합격 실적, 학생 수**.
+  정기휴무는 **화·목**입니다.
+- 학생 얼굴이 나온 사진은 쓰지 않습니다(초상권).
+- 문구는 `templates/index.template.html`에서 고치고 `python3 scripts/build.py`로 다시 만듭니다.
+- JSON-LD·`robots.txt`의 주소는 `https://lovesky974666-ai.github.io/` 기준입니다.
+
+## 직접 빌드하기
+
+```bash
+python3 scripts/build.py     # 표준 라이브러리만 사용(설치할 패키지 없음)
+```
